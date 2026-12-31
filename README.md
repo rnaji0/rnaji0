@@ -1,6 +1,6 @@
 ## Hi there, I'm Rami!
 
-I study CS at Georgia Tech with a focus on Systems.
+I study CS at Georgia Tech with a focus on Systems. I am particularly interested in concurrency and memory management!
 
 ✉️ Feel free to reach me @ rnaji3@gatech.edu
 <!--
